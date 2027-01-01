@@ -1,38 +1,18 @@
 # ByggePiloten
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Android](https://img.shields.io/badge/Android-14-green.svg)](https://developer.android.com/)
+ByggePiloten er en dansk markedsplads for byggeopgaver. Den er live på [byggepiloten.dk](https://byggepiloten.dk).
 
-**ByggePiloten** er en Android-app, der forbinder private kunder med håndværkerfirmaer for renoveringsopgaver. Kunder får hurtige tilbud, firmaer finder jobs – simpelt og sikkert.
+- Private beskriver deres opgave, fx nyt tag, badeværelse eller maling. Det er gratis og uforpligtende.
+- Lokale håndværkere og byggefirmaer giver bud på opgaven.
+- Den private sammenligner buddene og vælger selv det firma, der passer bedst.
+- Firmaer kan vise billeder af tidligere arbejde på deres profil.
 
-## 🎯 Formål
-- Nem måde at få tilbud på arbejde i hjemmet.
-- Appen er i udvikling (Android-only, pr. 11. dec. 2025).
+Kontakt: support@byggepiloten.dk
 
-## 🚀 Features
-- Onboarding og login.
-- Dashboard for kunder og firmaer.
-- Real-time opgaver og tilbud.
-- Offline-support og GDPR-kompatibel.
+## Om dette repo
 
-Se plan i [PLAN.txt](PLAN.txt).
+Repoet er en tidlig Android-prototype fra 2025. Det er ikke det, der kører på byggepiloten.dk i dag.
 
-## 📱 Screenshots
-*(Tilføj billeder her)*
+## Licens
 
-## 🛠️ Setup
-1. Klon: `git clone https://github.com/MattOMadsen/ByggePiloten3.git`
-2. Åbn i Android Studio.
-3. Tilføj Firebase (google-services.json).
-4. Byg: `./gradlew build`
-
-## 🤝 Bidrag
-Fork, branch, PR. Følg plan.txt.
-
-## 📄 Licens
-MIT.
-
-## 👨‍💻 Kontakt
-Matt Madsen – matt@byggepiloten.dk
-
-*Opdateret: 11. december 2025.*
+MIT
